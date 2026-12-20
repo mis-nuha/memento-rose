@@ -38,14 +38,15 @@ function focusShell() {
 }
 const answers = new Map(
   Object.entries({
-    help: 'ls · cd FOLDER · pwd · cat FILE · open PATH · tree\nwhoami · skills · education · projects\ncampus · health · rose · gpa · ctf · solve ANSWER\nsummon · calm · clear · ↑ previous command',
+    help: 'ls · cd FOLDER · pwd · cat FILE · open PATH · tree\nwhoami · skills · education · projects\ncampus · health · rose · santa · gpa · ctf · solve ANSWER\nsummon · calm · clear · ↑ previous command',
     whoami:
       'Nuhamin Eyasu / IT student, tutor and aspiring software engineer interested in cybersecurity.',
     skills:
       'Java & Python — algorithms and data structures\nSQL — relational databases and joins\nJavaScript — interactive web interfaces\nNetworking — subnetting and protocols',
     education: 'Information Technology, Mekelle Institute of Technology, Mekelle University.',
     projects:
-      '01 campus — GPA planning [concept]\n02 health — Tigray reporting [concept]\n03 rose — this portfolio [prototype]\nType campus, health or rose. Browse with open ~/Projects.',
+      '01 campus — GPA planning [concept]\n02 health — Tigray reporting [concept]\n03 rose — this portfolio [prototype]\n04 santa — Secret Santa Nuha Edition [deployed]\nType campus, health, rose or santa. Browse with open ~/Projects.',
+    santa: 'Secret Santa Nuha Edition · React, Three.js and D1. Read the case study with open ~/Projects/Secret-Santa.md',
     campus:
       'To reach 3.70 with 33 points in 9 credits, the last 4 credits need 3.775 points each. Try gpa 9:3.666667 4:4',
     health:

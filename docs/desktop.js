@@ -131,7 +131,7 @@ const archive = $('#archive').content,
 const places = ['Home', 'Projects', 'Skills', 'Education', 'Lab']
 const tree = {
   Home: ['Projects', 'Skills', 'Education', 'Lab', 'About.md'],
-  Projects: ['CampusTrack.md', 'Tigray-Health.md', 'Memento-Rose.md'],
+  Projects: ['CampusTrack.md', 'Tigray-Health.md', 'Memento-Rose.md', 'Secret-Santa.md'],
   Skills: ['Programming.md', 'Data-and-Networks.md'],
   Education: ['Mekelle-University.md', 'Teaching.md'],
   Lab: ['Rose-CTF.md', 'GPA-demo.md'],
@@ -158,6 +158,7 @@ const dirOf = (n) => Object.keys(tree).find((k) => tree[k].includes(n)) || 'Home
 const descriptions = {
   'CampusTrack.md': 'University GPA planner',
   'Tigray-Health.md': 'Community health reporting',
+  'Secret-Santa.md': 'Secret Santa Nuha Edition',
   'Memento-Rose.md': 'Interactive 3D portfolio',
   'About.md': 'Meet Nuhamin',
   'Rose-CTF.md': 'Encoding challenge',
@@ -426,13 +427,15 @@ function previewFile(name) {
       '<i></i>'.repeat(10) +
       '</div><small>8 of 10 reports</small></div>',
     '<img src="ivory.webp" alt="" width="148" height="148">',
+    '<img src="nuha.webp" alt="" width="148" height="148">',
   ]
   const intros = [
     'Which grade would put your semester GPA above 3.70? Work backwards from your target, then try the weighted average in the terminal.',
     'Explore a Tigrinya-first dashboard concept that shows the difference between zero visits and a missing report.',
     'See how one terminal command changes the lighting and opens the jaw of this 3D skull.',
+    'How do you give everyone one surprise gift when the guest list keeps changing?',
   ]
-  const title = ['CampusTrack', 'Tigray Health Dashboard', 'Memento Rose'][i]
+  const title = ['CampusTrack', 'Tigray Health Dashboard', 'Memento Rose', 'Secret Santa Nuha Edition'][i]
   preview.innerHTML =
     '<div><small>' +
     articles[i].querySelector('small').textContent +

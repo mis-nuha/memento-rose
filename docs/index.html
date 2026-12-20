@@ -70,6 +70,15 @@ IT student at Mekelle University.
 <div class="example">summon → shared scene state → lights + jaw<br>calm → reset lighting and close jaw</div>
 <h4>Keeping the terminal contained</h4><p>The command parser only recognises a fixed set of actions. It inserts typed text as plain text and never passes it to an operating system. Try the Base64 puzzle to see why encoding alone cannot keep a message secret.</p>
 <h4>Rendering the skull</h4><p>I shaped the skull and hinged jaw as two separate meshes. Three.js rotates them in the same scene as the rose and silver pendants. On devices without WebGL, a software renderer projects those same triangles onto a canvas.</p><h4>Accessibility</h4><p>Quick commands work without typing. Visitors can pause automatic motion, and the project archive and terminal remain usable when WebGL is unavailable.</p></details><button data-run="ctf">Try the decoding challenge ↗</button></article>
+<article><small>04 / Deployed · Full-stack development</small><h3>Secret Santa Nuha Edition</h3>
+<p>My friends wanted to run a gift exchange before we knew how many people would join. I built a single signup page that closes at a set time in Addis Ababa and lets each friend reveal one name.</p>
+<small>TypeScript · React · Three.js · Cloudflare D1</small>
+<details open><summary>How the draw works</summary>
+<img src="nuha.webp" alt="My Santa avatar holding a wrapped present" width="155" style="max-width:45%;float:right;margin:0 0 10px 12px">
+<h4>One gift each</h4><p>The server shuffles the names and rejects any draw where someone gets their own name. It prioritizes cross-gender matches and gives each recipient exactly one giver.</p>
+<div class="example">Example · 5 women and 3 men<br>6 cross-gender matches · 2 same-gender matches<br>8 gifts · 8 different recipients</div>
+<h4>Keeping the surprise</h4><p>Each signup gets a personal recovery code. After the deadline, the server returns just that participant’s match. I kept the live guest list and registration page separate from this case study.</p>
+<h4>Testing the draw</h4><p>I checked every gender split for groups of 3 to 100, then simulated registration just before and after the deadline.</p></details></article>
 </section>
 <section id="about"><div><small>03 / About me</small><h2>Nuhamin Eyasu</h2></div><p>I’m Nuhamin, an Information Technology student at Mekelle Institute of Technology, Mekelle University. I’ve tutored students and taught English, and I bring that experience to software design. I like building tools that let someone change one input and see why the result changes.</p><button data-item="Projects">Explore my projects ↗</button></section></template>
 <script src="shell.js"></script><script src="desktop.js"></script><script src="controls.js"></script><script type="module" src="scene.mjs"></script></body></html>

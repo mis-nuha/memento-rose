@@ -47,3 +47,7 @@ When Pages is enabled, it publishes `main` → `/docs` automatically. Review the
 Keep the repository private. All files in `docs/` become public when Pages is enabled. Visitors can inspect the delivered HTML, CSS, JavaScript, images, fonts and 3D assets. Keep credentials, private notes and personal documents out of this folder. The generation script, tests and Git history stay outside the published site. The terminal simulates a shell and the connectivity controls are visual only.
 
 The font and Three.js licenses are included in `docs/*-license.txt`.
+
+## Featured project
+
+[Secret Santa Nuha Edition](projects/secret-santa/) · Source code, matching tests and local setup.
