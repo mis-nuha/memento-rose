@@ -74,12 +74,12 @@ async function renderer() {
   host.prepend(canvas)
   host.dataset.engine = software ? 'canvas' : 'webgl'
   const cap = software
-    ? 2048
-    : Math.min(3840, engine.capabilities.maxTextureSize, engine.capabilities.maxRenderbufferSize || 3840)
+    ? 960
+    : Math.min(1920, engine.capabilities.maxTextureSize, engine.capabilities.maxRenderbufferSize || 1920)
   function size() {
     const n = Math.round(
       clamp(
-        host.clientWidth * (state.saver ? 1 : Math.min(devicePixelRatio * (software ? 1.65 : 2), 3)),
+        host.clientWidth * (state.saver ? 1 : Math.min(devicePixelRatio, software ? 1 : 2)),
         320,
         state.saver ? Math.min(cap, 1080) : cap,
       ),
@@ -206,3 +206,4 @@ try {
   document.querySelector('#spin').hidden = true
   host.removeAttribute('tabindex')
 }
+

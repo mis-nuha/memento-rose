@@ -103,7 +103,7 @@ $('#dock').innerHTML = dockKeys
   .join('')
 $('#tile').innerHTML = icon('tile')
 
-for (let i = 0; i < 112; i++)
+for (let i = 0; i < 40; i++)
   $('#stars').insertAdjacentHTML(
     'beforeend',
     '<i style="left:' +
@@ -143,7 +143,7 @@ const documents = {
   'Data-and-Networks.md':
     '<small>Skills / Systems</small><h2>Databases & networking</h2><p>My coursework covers SQL, relational databases, IP addressing, subnetting, error detection and operating systems.</p><p>One problem I’m exploring in the Tigray dashboard concept is how a query can keep a missing report distinct from a submitted zero.</p><button data-doc="Tigray-Health.md">Explore the SQL example ↗</button>',
   'Mekelle-University.md':
-    '<small>Education / Ethiopia</small><h2>Mekelle University</h2><p>Information Technology student at Mekelle Institute of Technology.</p><h4>Coursework</h4><p>Software engineering, advanced databases, web development, data communications, operating systems and data structures.</p><button data-doc="CampusTrack.md">See my GPA planner concept ↗</button>',
+    '<small>Education / Ethiopia</small><h2>Mekelle University</h2><p>Information Technology student at Mekelle Institute of Technology.</p><h4>Coursework</h4><p>Software engineering, advanced databases, web development, data communications, operating systems and data structures.</p><button data-doc="CampusTrack.md">See my GPA planner prototype ↗</button>',
   'Teaching.md':
     '<small>Experience / Teaching</small><h2>English teaching & tutoring</h2><p>I taught English at a language centre for two months and tutored students in my neighbourhood. I learned to break a difficult question into smaller steps and give students a chance to try each one.</p>',
   'Rose-CTF.md':
@@ -751,3 +751,4 @@ document.addEventListener('keydown', (e) => {
 })
 if (location.hash === '#work') browse('Projects')
 if (location.hash === '#about') readDoc('About.md')
+

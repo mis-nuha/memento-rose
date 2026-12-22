@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 490">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#d8d1ff"/><stop offset=".68" stop-color="#ffe4cd"/></linearGradient>
+<g id="tree"><path d="M0 0Q-42-7 0-120Q40-12 0 0" fill="#387b71"/><path d="M0 15V-75M0-20L-10-37M0-41L8-54" stroke="#24475b" stroke-width="4" fill="none"/></g>
+<g id="window"><path d="M0 0v-35a10 10 0 0 1 20 0V0" fill="#514781"/><path d="M10 0v-44M0-30h20" stroke="#afa1de" stroke-width="2"/></g>
+<g id="wing"><path d="M0 0h170v130H0" fill="#ffdbb8"/><path d="M-10 0l35-36h130l22 36" fill="#7059b2"/><path stroke="#fff6d9" stroke-width="8" d="M0 5h170M0 66h170"/><use href="#window" x="20" y="58"/><use href="#window" x="60" y="58"/><use href="#window" x="100" y="58"/><use href="#window" x="20" y="122"/><use href="#window" x="60" y="122"/><use href="#window" x="100" y="122"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0h600v490H0z"/><circle cx="399" cy="119" r="63" fill="#fff6ce"/>
+<path fill="#fff8ed" d="M80 120q15-20 40-12q17-52 56-14q27-5 42 26M427 158q20-25 39-17q24-46 54 0q23-8 38 17"/>
+<path fill="#baace8" d="M0 136l86 42 48-14 52 33 62-26 52 35 120-45 30 28 75-27 75-56v260H0"/>
+<path fill="#9587d2" d="M0 168l80 48 19-8 100 48 196-11 87-57 38 21 80-26v182H0"/>
+<path fill="#83c8ab" d="M0 242Q248 339 600 227V490H0"/>
+<path fill="none" stroke="#52497d" stroke-width="3" stroke-linecap="round" d="M206 78q9-2 15 7q5-10 15-11M253 108q6-1 10 5q4-8 10-8M167 142q8 0 12 6q3-8 10-9"/>
+<use href="#wing" x="89" y="227"/><use href="#wing" transform="translate(511 227) scale(-1 1)"/>
+<path fill="#fff1cf" d="M212 357V202l88-56 88 56v155"/><path fill="#4f427e" d="M190 210l110-76 110 76h-20l-90-60-90 60"/>
+<circle cx="300" cy="185" r="18" fill="white" stroke="#7864d9" stroke-width="5"/><path d="M300 173v12l9 5" stroke="#393661" stroke-width="3" fill="none"/>
+<path fill="#b18ca0" d="M217 220h166v137H217"/><path d="M270 357v-74a30 30 0 0 1 60 0v74" fill="#42396e"/>
+<path stroke="#fff5db" stroke-width="18" d="M232 220v137M260 220v137M340 220v137M368 220v137M206 218h188M196 357h208"/>
+<path fill="#ffe5c4" d="M250 366h100l126 124H116"/>
+<use href="#tree" x="85" y="357"/><use href="#tree" transform="translate(44 390) scale(1.6)"/><use href="#tree" transform="translate(521 375) scale(1.55)"/><use href="#tree" x="564" y="380"/>
+<path fill="#579886" d="M0 355q40-61 88 0q40-31 68 26l92 0-138 109H0M600 336q-42-12-67 31q-50-45-84 10l-89 5 125 108h115"/>
+</svg>
