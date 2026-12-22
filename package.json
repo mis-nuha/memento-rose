@@ -3,7 +3,7 @@
   "private": true,
   "description": "Nuhamin Eyasu’s interactive portfolio",
   "scripts": {
-    "test": "node source/verify-desktop.cjs && node source/verify-mesh.mjs",
+    "test": "node source/verify-portfolio.cjs && node source/verify-desktop.cjs && node source/verify-mesh.mjs",
     "start": "python3 -m http.server 8000 --bind 127.0.0.1 --directory docs"
   },
   "devDependencies": {

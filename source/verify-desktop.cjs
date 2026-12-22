@@ -2,7 +2,7 @@
 const { JSDOM } = require('jsdom'),
   fs = require('node:fs'),
   assert = require('node:assert/strict')
-const dom = new JSDOM(fs.readFileSync('docs/index.html', 'utf8'), {
+const dom = new JSDOM(fs.readFileSync('docs/desktop.html', 'utf8'), {
   url: 'http://localhost/',
   runScripts: 'outside-only',
   pretendToBeVisual: true,
@@ -111,3 +111,4 @@ assert(!$('#files').hidden)
 assert.deepEqual(problems, [])
 dom.window.close()
 console.log('Desktop interaction tests passed')
+

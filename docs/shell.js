@@ -45,7 +45,7 @@ const answers = new Map(
       'Java & Python — algorithms and data structures\nSQL — relational databases and joins\nJavaScript — interactive web interfaces\nNetworking — subnetting and protocols',
     education: 'Information Technology, Mekelle Institute of Technology, Mekelle University.',
     projects:
-      '01 campus — GPA planning [concept]\n02 health — Tigray reporting [concept]\n03 rose — this portfolio [prototype]\n04 santa — Secret Santa Nuha Edition [deployed]\nType campus, health, rose or santa. Browse with open ~/Projects.',
+      '01 campus — GPA planning [prototype]\n02 health — TenaLink reporting [concept]\n03 rose — this portfolio [prototype]\n04 santa — Secret Santa Nuha Edition [deployed]\nType campus, health, rose or santa. Browse with open ~/Projects.',
     santa: 'Secret Santa Nuha Edition · React, Three.js and D1. Read the case study with open ~/Projects/Secret-Santa.md',
     campus:
       'To reach 3.70 with 33 points in 9 credits, the last 4 credits need 3.775 points each. Try gpa 9:3.666667 4:4',
@@ -144,3 +144,4 @@ document.querySelectorAll('.row button').forEach(
       if (matchMedia('(pointer:fine)').matches) field.focus({ preventScroll: true })
     }),
 )
+

@@ -1,84 +1,95 @@
-<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name="theme-color" content="#120a12">
-<meta name="description" content="Nuhamin Eyasu’s interactive portfolio. Explore software engineering projects, cybersecurity exercises and a custom Three.js scene in a gothic Linux-inspired desktop.">
-<link rel="icon" href="rose.svg" type="image/svg+xml">
-<link rel="preload" as="font" type="font/woff2" href="bodoni-moda-latin-500-normal.woff2" crossorigin>
-<link rel="preload" as="font" type="font/woff2" href="bodoni-moda-latin-500-italic.woff2" crossorigin>
-<link rel="preload" as="font" type="font/woff2" href="ibm-plex-mono-latin-400-normal.woff2" crossorigin>
-<link rel="modulepreload" href="three.mjs">
-<link rel="preload" as="fetch" href="ivory.bin" crossorigin>
-<title>Nuhamin Eyasu — Memento Rose</title>
-<link rel="stylesheet" href="desktop.css"><link rel="stylesheet" href="controls.css"><body>
-<div id="wall" aria-hidden="true"></div><div id="stars" aria-hidden="true"></div>
-<header><button data-act="apps" aria-label="Application launcher" id="arch"><svg viewBox="0 0 32 32" width="25" fill="currentColor"><path d="M16 1Q14 7 11.8 11L16 15L11 12.4L2 30Q7 26 12.4 25.3C11 16 21 16 19.6 25.3Q25 26 30 30L25 20.5L21.4 18L24 18.8Q19 10 16 1"/></svg></button><button data-act="spaces">Workspaces</button><button data-act="apps" id="applications">Applications</button>
-<button aria-label="Calendar" id="clock" data-act="date"></button><div class="tray"><button id="tile" title="Tile windows" aria-label="Tile windows"></button><button data-act="quick" id="status" aria-label="Quick settings" title="Quick settings" aria-expanded="false" aria-haspopup="dialog" aria-controls="panel"></button></div></header>
-<main>
-<div id="shortcuts" aria-label="Desktop folders"></div>
-<div class="identity"><div class="brand"><span>♱</span> Memento Rose <span>✦</span></div>
-<h1>Nuhamin <em>Eyasu</em></h1><div class="role">Software engineering <b>×</b> Cybersecurity</div></div>
-<div id="terminal" role="region" class="window shell" aria-label="Terminal"><div class="bar"><div class="dots"></div><span>nuhamin@abyss ~ portfolio</span><span class="shelltag">interactive shell</span><button class="max" aria-label="Maximize Terminal">⛶</button></div>
-<div id="out" tabindex="0" role="log" aria-label="Command output"><b>❯ whoami</b>
-IT student at Mekelle University.
-<span class="hint">Type <b>help</b> or choose a command below.</span></div>
-<form><label for="cmd">visitor@abyss:~$</label><input id="cmd" placeholder="Type a command…" autocapitalize="none" autocomplete="off" spellcheck="false" maxlength="120"><button aria-label="Run command"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M20 5v10H4m5-5-5 5 5 5"/></svg></button></form>
-<div class="row"><button>skills</button><button>projects</button><button>education</button><button>ctf</button><button>clear</button><button>summon</button></div></div>
-<div id="files" hidden role="region" class="window" aria-label="File manager"><div class="bar"><div class="dots"></div><span>Files</span><button class="max" aria-label="Maximize Files">⛶</button></div>
-<div class="tools"><button id="back" aria-label="Back">‹</button><button id="next" aria-label="Forward">›</button><div id="path"></div><button id="view" title="Switch file view" aria-label="Switch file view"></button></div>
-<div class="browser"><aside></aside><div id="listing"></div></div><div id="count"></div></div>
-<div id="reader" role="region" class="window" hidden aria-label="Document viewer"><div class="bar"><div class="dots"></div><span>Reader</span><button class="max" aria-label="Maximize document">⛶</button></div><div id="document" tabindex="0"></div></div>
-<figure>
-<div class="art" tabindex="0" role="group" aria-label="Three-dimensional skull. Drag or use left and right arrow keys to turn. Home resets the view.">
-<svg class="dial" viewBox="-250 -250 500 500" aria-hidden="true">
-<defs>
-<linearGradient id="orbit" x2="0" y2="1"><stop stop-color="#ff9eb9"/><stop offset=".5" stop-color="#aa5776"/><stop offset="1" stop-color="#fa9fb3"/></linearGradient>
-<path id="spark" d="M0-12Q1-1 8 0Q1 1 0 12Q-1 1-8 0Q-1-1 0-12Z" fill="#ffe5e5"/>
-</defs>
-<g fill="none" stroke="url(#orbit)">
-<circle r="175" stroke-width="1.15"/><circle r="184" stroke-width=".6" stroke-opacity=".38"/>
-<circle r="196" stroke-width="1.3" stroke-dasharray=".3 7.39" stroke-linecap="round" stroke-opacity=".6"/>
-</g><path transform="rotate(6)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(12)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(18)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(24)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(30)" d="M0-181V-190" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(36)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(42)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(48)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(54)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(60)" d="M0-181V-190" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(66)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(72)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(78)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(84)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(96)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(102)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(108)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(114)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(120)" d="M0-181V-190" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(126)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(132)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(138)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(144)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(150)" d="M0-181V-190" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(156)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(162)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(168)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(174)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(186)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(192)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(198)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(204)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(210)" d="M0-181V-190" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(216)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(222)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(228)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(234)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(240)" d="M0-181V-190" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(246)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(252)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(258)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(264)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(276)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(282)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(288)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(294)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(300)" d="M0-181V-190" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(306)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(312)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(318)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(324)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(330)" d="M0-181V-190" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(336)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(342)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(348)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><path transform="rotate(354)" d="M0-181V-185" stroke="#f7a7bf" stroke-opacity=".65" stroke-width=".65"/><g transform="rotate(0) translate(0 -183)"><path d="M-21 2Q-7 2 0-20Q7 2 21 2Q7 2 0 19Q-7 2-21 2Z" stroke="#e698ac" stroke-width=".8" fill="#390f22"/><use href="#spark"/></g><g transform="rotate(90) translate(0 -183)"><path d="M-21 2Q-7 2 0-20Q7 2 21 2Q7 2 0 19Q-7 2-21 2Z" stroke="#e698ac" stroke-width=".8" fill="#390f22"/><use href="#spark"/></g><g transform="rotate(180) translate(0 -183)"><path d="M-21 2Q-7 2 0-20Q7 2 21 2Q7 2 0 19Q-7 2-21 2Z" stroke="#e698ac" stroke-width=".8" fill="#390f22"/><use href="#spark"/></g><g transform="rotate(270) translate(0 -183)"><path d="M-21 2Q-7 2 0-20Q7 2 21 2Q7 2 0 19Q-7 2-21 2Z" stroke="#e698ac" stroke-width=".8" fill="#390f22"/><use href="#spark"/></g><use href="#spark" transform="translate(151 -156) scale(0.6)"/><use href="#spark" transform="translate(-103 -159) scale(0.48)"/><use href="#spark" transform="translate(-148 83) scale(0.72)"/><use href="#spark" transform="translate(172 -72) scale(0.48)"/><use href="#spark" transform="translate(94 153) scale(0.35)"/><use href="#spark" transform="translate(-216 -41) scale(0.56)"/><use href="#spark" transform="translate(-154 153) scale(0.36)"/><use href="#spark" transform="translate(199 93) scale(0.66)"/></svg>
-<img id="poster" width="900" height="900" alt="" src="ivory.webp" fetchpriority="high">
-<i class="flare"></i><i class="flare"></i>
-</div>
-<div class="controls"><button id="spin"><svg viewBox="0 0 24 24"><path d="M20 8a9 9 0 1 0 0 8M20 3v6h-6"/></svg>Rotate</button><button id="haunt" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 2v20M5 9h14M10 4h4M7 7v4M17 7v4"/></svg><span>Haunt mode</span></button><button id="pause"><svg viewBox="0 0 24 24"><path d="M8 5v14m8-14v14"/></svg><span>Pause</span></button></div></figure>
-</main>
-<nav id="dock" aria-label="Application dock"></nav><div id="overlay" hidden><div id="panel" role="dialog" aria-modal="true" tabindex="-1" aria-label="Applications"></div></div>
-<template id="archive"><section id="work"><small>02 / Selected work</small><h2>The Archives</h2>
-<article><small>01 / Concept · Academic planning</small><h3>CampusTrack — University GPA Planner</h3>
-<p>A student has one exam left and wants a 3.70 semester GPA. What grade would get them there? CampusTrack would work backwards from that target, accounting for the credit hours of each course.</p>
-<small>JavaScript · Weighted averages · Form validation</small>
-<details open><summary>How the calculation works</summary>
-<h4>From grades to a decision</h4>
-<p>Imagine a student has earned 33 grade points across nine credits. With one four-credit course left, a 3.70 average requires 48.1 points across 13 credits. The remaining course must contribute 15.1 points, or 3.775 per credit.</p>
-<p>On an example scale where A− is 3.7 and A is 4.0, the student needs an A. The planner would show both outcomes so they can check the reasoning.</p>
-<div class="example">A− &nbsp; (33 + 4 × 3.7) ÷ 13 = 3.677<br>A &nbsp;&nbsp; (33 + 4 × 4.0) ÷ 13 = 3.769</div>
-<h4>What I’d test</h4><p>Different universities can assign different values to the same letter grade. I’d keep the scale separate from the calculation and verify it against the university’s published rules. I’d test zero credits, missing grades, repeated courses and targets above the highest possible GPA.</p>
-</details><button data-run="gpa 9:3.666667 4:4">Try the weighted average ↗</button></article>
-<article><small>02 / Concept · Community health</small><h3>Tigray Health Dashboard</h3>
-<p>A district coordinator and an NGO partner need to know which facilities have reported this month. A blank cell could mean no visits, a delayed report or a missing record. Each calls for a different response.</p>
-<small>Data modelling · SQL · Multilingual UX</small>
-<details><summary>Explore the reporting workflow</summary>
-<h4>Start with a question</h4><p>The proposed Tigrinya-first dashboard would let staff select a district, month and programme, such as maternal health or disease prevention. English and Amharic views would use the same underlying records.</p>
-<div class="example">Illustrative data · 10 facilities expected<br>8 submitted reports · 2 awaiting reports<br>1 of the 8 reported zero visits</div>
-<h4>How I’d keep the numbers honest</h4><p>I’d match the expected facilities against submitted reports using a SQL left join. That keeps missing facilities visible. A submitted zero would count toward the 80% reporting rate. Missing records would remain unreported and excluded from visit totals.</p>
-<h4>What needs validation</h4><p>I’d ask local staff to check the programme names and translations, then test whether a coordinator can identify both missing reports on a slow phone connection. The proposed NGO view would show approved aggregates only. The example uses fictional counts.</p>
-</details><button data-run="health">Inspect sample data ↗</button></article>
-<article><small>03 / Working prototype · Creative development</small><h3>Memento Rose — Developer Terminal</h3>
-<p>I wanted a recruiter to reach my projects in one click and a curious developer to discover them through a command line. Both routes lead to the same archive.</p>
-<small>Three.js · JavaScript · DOM events</small>
-<details><summary>Follow a command through the code</summary>
-<h4>From text to motion</h4><p>Typing <code>summon</code> and pressing the Haunt mode button call the same function. It updates the lighting and the target angle of the jaw. The animation loop moves the jaw toward that angle over several frames.</p>
-<div class="example">summon → shared scene state → lights + jaw<br>calm → reset lighting and close jaw</div>
-<h4>Keeping the terminal contained</h4><p>The command parser only recognises a fixed set of actions. It inserts typed text as plain text and never passes it to an operating system. Try the Base64 puzzle to see why encoding alone cannot keep a message secret.</p>
-<h4>Rendering the skull</h4><p>I shaped the skull and hinged jaw as two separate meshes. Three.js rotates them in the same scene as the rose and silver pendants. On devices without WebGL, a software renderer projects those same triangles onto a canvas.</p><h4>Accessibility</h4><p>Quick commands work without typing. Visitors can pause automatic motion, and the project archive and terminal remain usable when WebGL is unavailable.</p></details><button data-run="ctf">Try the decoding challenge ↗</button></article>
-<article><small>04 / Deployed · Full-stack development</small><h3>Secret Santa Nuha Edition</h3>
-<p>My friends wanted to run a gift exchange before we knew how many people would join. I built a single signup page that closes at a set time in Addis Ababa and lets each friend reveal one name.</p>
-<small>TypeScript · React · Three.js · Cloudflare D1</small>
-<details open><summary>How the draw works</summary>
-<img src="nuha.webp" alt="My Santa avatar holding a wrapped present" width="155" style="max-width:45%;float:right;margin:0 0 10px 12px">
-<h4>One gift each</h4><p>The server shuffles the names and rejects any draw where someone gets their own name. It prioritizes cross-gender matches and gives each recipient exactly one giver.</p>
-<div class="example">Example · 5 women and 3 men<br>6 cross-gender matches · 2 same-gender matches<br>8 gifts · 8 different recipients</div>
-<h4>Keeping the surprise</h4><p>Each signup gets a personal recovery code. After the deadline, the server returns just that participant’s match. I kept the live guest list and registration page separate from this case study.</p>
-<h4>Testing the draw</h4><p>I checked every gender split for groups of 3 to 100, then simulated registration just before and after the deadline.</p></details></article>
-</section>
-<section id="about"><div><small>03 / About me</small><h2>Nuhamin Eyasu</h2></div><p>I’m Nuhamin, an Information Technology student at Mekelle Institute of Technology, Mekelle University. I’ve tutored students and taught English, and I bring that experience to software design. I like building tools that let someone change one input and see why the result changes.</p><button data-item="Projects">Explore my projects ↗</button></section></template>
-<script src="shell.js"></script><script src="desktop.js"></script><script src="controls.js"></script><script type="module" src="scene.mjs"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100d12">
+  <meta name="description" content="Nuhamin Eyasu — information technology student, aspiring software engineer and cybersecurity enthusiast. Explore practical web applications and an interactive gothic developer desktop.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nuhamin Eyasu · Memento Rose">
+  <meta property="og:description" content="Software engineering, cybersecurity and purposeful digital experiences.">
+  <meta property="og:image" content="https://mis-nuha.github.io/memento-rose/ivory.webp">
+  <meta property="og:url" content="https://mis-nuha.github.io/memento-rose/">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Nuhamin Eyasu — Software Engineering & Cybersecurity</title>
+  <link rel="icon" href="rose.svg" type="image/svg+xml">
+  <link rel="preload" href="bodoni-moda-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="wordmark" href="./" aria-label="Memento Rose home"><img src="rose.svg" alt="" width="29" height="29"><span>Memento Rose<span class="wordmark-period">.</span></span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#lab">Lab</a>
+        <a href="https://github.com/mis-nuha">GitHub</a>
+      </nav>
+      <a class="nav-desktop" href="desktop.html" aria-label="Interactive desktop"><span aria-hidden="true" class="terminal-symbol">⌘</span><span class="desktop-label">Interactive desktop</span><span class="short-desktop-label">Desktop</span></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="small-line"></span> Information Technology · Ethiopia</p>
+        <h1 id="hero-title">Nuhamin<br><em>Eyasu.</em></h1>
+        <p class="hero-role">Aspiring software engineer<br class="role-break"> & cybersecurity enthusiast.</p>
+        <p class="lede">I build thoughtful digital tools, explore the systems behind them, and turn everyday problems into meaningful software.</p>
+        <div class="actions">
+          <a class="button primary" href="#work">Explore my work</a>
+          <a class="button secondary" href="desktop.html">Enter interactive desktop</a>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <div class="art-frame">
+          <div class="art-cross" aria-hidden="true">✦</div>
+          <div class="art-orbit"></div>
+          <img src="ivory.webp" width="900" height="900" alt="An ivory skull, a crimson rose and ornate silver crosses, the signature artwork of Memento Rose." fetchpriority="high">
+          <div class="art-cross bottom" aria-hidden="true">✦</div>
+        </div>
+        <figcaption><span>Original 3D artwork · Memento Rose</span><a href="desktop.html">Explore in 3D <span aria-hidden="true">↗</span></a></figcaption>
+      </figure>
+    </section>
+    <div class="identity-strip"><div class="container strip-inner"><span>MEKELLE INSTITUTE OF TECHNOLOGY</span><span>WEB DEVELOPMENT <b>·</b> CYBERSECURITY <b>·</b> SYSTEMS</span></div></div>
+    <section class="work-section container" id="work" aria-labelledby="work-title">
+      <div class="section-head"><div><p class="eyebrow">Portfolio</p><h2 id="work-title">Selected <em>work.</em></h2></div><p>Practical applications, creative experiments and a community-focused concept.</p></div>
+      <article class="featured project" id="campustrack">
+        <div class="project-visual campus-visual" aria-label="Illustrative CampusTrack target GPA scenario">
+          <div class="app-window" aria-hidden="true">
+            <div class="app-top"><span class="app-logo">C.</span><strong>CampusTrack</strong><div class="app-menu">Academic planner</div></div>
+            <div class="app-body"><small>Target GPA · Example</small><div class="gpa-row"><div><span class="app-numbers">3.70</span><span class="app-label">Semester goal</span></div><div class="app-grade">A<small>Needed grade</small></div></div>
+            <div class="gpa-track"><span></span><i></i></div>
+            <div class="app-result"><span>With A−</span><b>3.692</b></div><div class="app-result"><span>With A</span><b>3.769</b></div>
+            <div class="app-note">13 total credit hours · Example scale</div></div>
+          </div>
+        </div>
+        <div class="project-copy"><p class="project-meta"><span class="status active">Working prototype</span> <span>Education</span></p><h3>CampusTrack</h3><p class="project-subtitle">Plan the semester, not just the result.</p>
+          <p>A GPA calculator and exam planner designed around Ethiopian university credit hours and editable grading scales. Students can calculate averages, work backward from a target, plan study time and manage deadlines.</p>
+          <ul class="tech" aria-label="Technologies"><li>TypeScript</li><li>JavaScript</li><li>Local storage</li></ul>
+          <div class="project-actions"><a class="button primary" href="projects/campustrack/">Try CampusTrack</a><a class="text-link" href="https://github.com/mis-nuha/memento-rose/tree/portfolio-refinement-2026-12-22/projects/campustrack">Source code <span aria-hidden="true">↗</span></a></div>
+          <details><summary>Technical approach</summary><p>Weighted GPA divides total grade points by graded credits. With 33 points in nine credits and one four-credit course left, a 3.70 target requires 3.775 points per credit. On the default example scale, A− is 3.75 and A is 4.0, so an A reaches the target. University-specific scales must be verified with the registrar. Data stays in the browser; export a backup before clearing site data.</p></details>
+        </div>
+      </article>
+      <div class="project-grid">
+        <article class="project project-card" id="santa">
+          <div class="project-visual santa-visual"><img loading="lazy" src="secret-santa-nuha-edition/santa.webp" width="1254" height="1254" alt="Personalized Santa avatar holding a Christmas present"></div>
+          <div class="project-copy"><p class="project-meta"><span class="status active">Deployed project</span><span>Full-stack</span></p><h3>Secret Santa</h3><p class="project-subtitle">A fair gift exchange, without accounts.</p><p>A festive signup experience with timed matching, one gift per person, and private recovery codes. The draw prioritizes cross-gender matches when possible.</p><ul class="tech"><li>React</li><li>TypeScript</li><li>Three.js</li><li>SQLite / D1</li></ul><a class="text-link" href="https://github.com/mis-nuha/memento-rose/tree/main/projects/secret-santa">View source & local demo setup <span aria-hidden="true">↗</span></a>
+          <details><summary>Technical approach</summary><p>Every participant gives to one other participant and receives exactly one gift. No self-matches are allowed. The local development edition uses SQLite; the hosted event uses a separate database and is not linked here to protect the real exchange.</p></details></div>
+        </article>
+        <article class="project project-card" id="tenalink">
+          <div class="project-visual health-visual" aria-label="TenaLink proposed dashboard, fictional reporting data">
+            <div class="health-window" aria-hidden="true"><div class="health-top"><span class="health-brand">✚ TenaLink</span><small>ዋና ገጽ / Overview</small></div><p>Reporting overview <span>Sample</span></p><div class="report-stat"><strong>80<span>%</span></strong><span>8 of 10 facilities reported</span></div><div class="report-bar"><i></i></div><div class="health-rows"><div><i></i> Maternal health <b>Submitted</b></div><div><i></i> Disease prevention <b>Pending</b></div></div></div>
+          </div>
+          <div class="project-copy"><p class="project-meta"><span class="status concept">Concept</span><span>Community health</span></p><h3>TenaLink</h3><p class="project-subtitle">Clarity for regional health coordination.</p><p>A proposed multilingual dashboard for facilities, regional health staff and NGOs in Tigray. The concept distinguishes missing reports from submitted zero values.</p><ul class="tech"><li>SQL modelling</li><li>Multilingual UX</li><li>Data visualization</li></ul><a class="text-link" href="https://github.com/mis-nuha/memento-rose/tree/portfolio-refinement-2026-12-22/projects/tenalink">Read the concept brief <span aria-hidden="true">↗</span></a>
+          <details><summary>Technical approach</summary><p>A SQL left join can match expected facilities to submitted reports, retaining facilities with missing records. In a fictional example, eight of ten facilities submitted reports, including one reporting zero visits. The reporting rate is 80%; missing records are not assumed to be zero. No real facility data is used.</p></details></div>
+        </article>
+      </div>
+    </section>
+    <section class="lab-section" id="lab"><div class="container lab-grid"><div class="lab-copy"><p class="eyebrow">Creative development</p><h2>A little <em>curiosity.</em></h2><p class="lab-lede">A portfolio can be more than a page. Explore my original Linux-inspired desktop, rotate the custom skull, open folders, and run commands in a simulated terminal.</p><a class="button secondary" href="desktop.html">Open the interactive desktop</a><p class="fine-print">The terminal is a contained browser simulation. No operating-system access.</p></div><div class="terminal-preview"><div class="terminal-bar"><span class="terminal-dot"></span><span class="terminal-dot"></span><span class="terminal-dot"></span><span>nuhamin@abyss:~</span></div><div class="terminal-content"><p><span>❯</span> whoami</p><p class="terminal-answer">Nuhamin Eyasu • IT student</p><p><span>❯</span> ls projects</p><p class="terminal-answer">CampusTrack&nbsp; TenaLink&nbsp; Secret-Santa</p><p><span>❯</span> ctf</p><p class="terminal-answer">Decode Base64 → Uk9TRQ==</p><p class="terminal-prompt"><span>❯</span> <a href="desktop.html">Try a command in the terminal</a></p></div></div></div></section>
+    <section class="about-section container" id="about"><div class="section-head"><div><p class="eyebrow">About me</p><h2>Always <em>learning.</em></h2></div></div><div class="about-grid"><div><p class="about-intro">I'm an Information Technology student at Mekelle Institute of Technology, Mekelle University.</p><p>I'm interested in the intersection of software engineering, cybersecurity and practical problem solving. Teaching and tutoring have shaped how I approach technology: make complex ideas understandable, and make the tools themselves easy to use.</p><a class="text-link" href="https://github.com/mis-nuha">Browse my GitHub profile <span aria-hidden="true">↗</span></a></div><dl class="skill-list"><div><dt>Development</dt><dd>Java · Python · JavaScript · TypeScript</dd></div><div><dt>Data & systems</dt><dd>SQL · Databases · Operating systems</dd></div><div><dt>Networking & security</dt><dd>Network fundamentals · CTF exercises</dd></div><div><dt>Creative web</dt><dd>HTML · CSS · Three.js</dd></div></dl></div></section>
+  </main>
+  <footer><div class="container footer-inner"><div><a href="./" class="wordmark"><img src="rose.svg" alt="" width="25" height="25">Memento Rose.</a><p>Nuhamin Eyasu · Ethiopia</p></div><div class="footer-links"><a href="#work">Projects</a><a href="desktop.html">Desktop</a><a href="https://github.com/mis-nuha">GitHub</a></div><a href="#main" class="back-top">Back to top ↑</a></div></footer>
+</body>
+</html>
