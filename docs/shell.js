@@ -38,7 +38,9 @@ function focusShell() {
 }
 const answers = new Map(
   Object.entries({
-    help: 'ls · cd FOLDER · pwd · cat FILE · open PATH · tree\nwhoami · skills · education · projects\ncampus · health · rose · santa · gpa · ctf · solve ANSWER\nsummon · calm · clear · ↑ previous command',
+    help: 'ls · cd FOLDER · pwd · cat FILE · open PATH · tree\nwhoami · skills · education · projects · cv\ncampus · health · rose · santa · gpa · ctf · solve ANSWER\nsummon · calm · clear · ↑ previous command',
+    cv: 'Full-Stack Developer CV · Download the PDF below.',
+    resume: 'Full-Stack Developer CV · Download the PDF below.',
     whoami:
       'Nuhamin Eyasu / IT student, tutor and aspiring software engineer interested in cybersecurity.',
     skills:
@@ -107,6 +109,14 @@ function run(raw) {
     shortcut.dataset.item = 'Projects'
     shortcut.textContent = 'Open Projects ↗'
     entry.append('\n', shortcut)
+  }
+  if (key === 'cv' || key === 'resume') {
+    const link = document.createElement('a')
+    link.href = 'Nuhamin_Eyasu_Full_Stack_Developer_CV.pdf'
+    link.download = 'Nuhamin_Eyasu_Full_Stack_Developer_CV.pdf'
+    link.className = 'cv-download'
+    link.textContent = 'Download CV (PDF)'
+    entry.append('\n', link)
   }
   log.append(entry)
   while (log.children.length > 55) log.firstChild.remove()
